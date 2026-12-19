@@ -26,7 +26,13 @@ Tests: npm test --prefix server
 
 Screenshots
 
-
+WEBSITE-
+<img width="1917" height="971" alt="Screenshot 2026-12-20 003932" src="https://github.com/user-attachments/assets/73c68a3d-78ac-4d73-9d41-5a4a6bddbb0a" />
+<img width="1917" height="931" alt="Screenshot 2026-12-20 003815" src="https://github.com/user-attachments/assets/d0bc5fd1-1f3e-4835-a104-a8a29ca0c462" />
+<img width="1917" height="971" alt="Screenshot 2026-12-20 003450" src="https://github.com/user-attachments/assets/d3ea6a4f-0ca1-409e-a982-e07ebede963d" />
+ CODE0 AI-
+ <img width="1917" height="1075" alt="Screenshot 2026-12-20 004508" src="https://github.com/user-attachments/assets/7b6bb129-83b4-459f-8a40-d089370a6487" />
+<img width="1278" height="997" alt="Screenshot 2026-12-20 004702" src="https://github.com/user-attachments/assets/350bf1b0-3794-43b4-bedf-7b44c9f1a1c8" />
 
 
 AI Tool Usage (Code0)
