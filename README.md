@@ -20,8 +20,8 @@ Architecture
 text
 
 InternTrack/
-├── client/   # React UI (App, StatsBar, ApplicationForm, FilterBar, ApplicationCard)
-└── server/   # Express API & MongoDB (models, routes, controllers, guidance, seed)
+ client/   # React UI (App, StatsBar, ApplicationForm, FilterBar, ApplicationCard)
+ server/   # Express API & MongoDB (models, routes, controllers, guidance, seed)
 
 Setup & Installation -
 bash
